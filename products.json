@@ -6,7 +6,7 @@
     "type": "spray",
     "size": "30ml",
     "price": 89,
-    "image": "images/fresh.jpg",
+    "image": "9hutd79.jpg",
     "description": "กลิ่นสะอาด โปร่งเบา ให้ความรู้สึกสดชื่นตลอดวัน ขนาดพกพาสะดวก"
   },
   {
@@ -16,7 +16,7 @@
     "type": "spray",
     "size": "100ml",
     "price": 199,
-    "image": "images/fresh.jpg",
+    "image": "9hutd79.jpg",
     "description": "กลิ่นสะอาด โปร่งเบา ให้ความรู้สึกสดชื่นตลอดวัน ขนาดคุ้มค่าสำหรับใช้ที่บ้าน"
   },
   {
@@ -26,7 +26,7 @@
     "type": "spray",
     "size": "30ml",
     "price": 89,
-    "image": "images/sweet.jpg",
+    "image": "hmsk5ehm.jpg",
     "description": "กลิ่นหวานนุ่ม อบอุ่น ละมุนติดผิว ขนาดพกพาสะดวก"
   },
   {
@@ -36,7 +36,7 @@
     "type": "spray",
     "size": "100ml",
     "price": 199,
-    "image": "images/sweet.jpg",
+    "image": "hmsk5ehm.jpg",
     "description": "กลิ่นหวานนุ่ม อบอุ่น ละมุนติดผิว ขนาดคุ้มค่าสำหรับใช้ที่บ้าน"
   },
   {
@@ -46,7 +46,7 @@
     "type": "spray",
     "size": "30ml",
     "price": 89,
-    "image": "images/confident.jpg",
+    "image": "hx9trs.jpg",
     "description": "กลิ่นเข้ม มีน้ำหนัก เพิ่มความมั่นใจในทุกการเข้าสังคม ขนาดพกพาสะดวก"
   },
   {
@@ -56,7 +56,7 @@
     "type": "spray",
     "size": "100ml",
     "price": 199,
-    "image": "images/confident.jpg",
+    "image": "hx9trs.jpg",
     "description": "กลิ่นเข้ม มีน้ำหนัก เพิ่มความมั่นใจในทุกการเข้าสังคม ขนาดคุ้มค่าสำหรับใช้ที่บ้าน"
   },
   {
@@ -66,7 +66,7 @@
     "type": "spray",
     "size": "30ml",
     "price": 89,
-    "image": "images/romance.jpg",
+    "image": "yecr68ye.jpg",
     "description": "กลิ่นอ่อนหวาน นุ่มนวล เหมาะกับช่วงเวลาพิเศษ ขนาดพกพาสะดวก"
   },
   {
@@ -76,7 +76,7 @@
     "type": "spray",
     "size": "100ml",
     "price": 199,
-    "image": "images/romance.jpg",
+    "image": "yecr68ye.jpg",
     "description": "กลิ่นอ่อนหวาน นุ่มนวล เหมาะกับช่วงเวลาพิเศษ ขนาดคุ้มค่าสำหรับใช้ที่บ้าน"
   },
   {
@@ -86,7 +86,7 @@
     "type": "rollon",
     "size": null,
     "price": 149,
-    "image": "images/fresh.jpg",
+    "image": "9hutd79.jpg",
     "description": "โรลออนกลิ่นสะอาดสดชื่น ช่วยให้ผิวใต้วงแขนรู้สึกแห้งสบายและหอมนาน"
   },
   {
@@ -96,7 +96,7 @@
     "type": "rollon",
     "size": null,
     "price": 149,
-    "image": "images/sweet.jpg",
+    "image": "hmsk5ehm.jpg",
     "description": "โรลออนกลิ่นหวานนุ่ม ช่วยให้ผิวใต้วงแขนรู้สึกแห้งสบายและหอมนาน"
   }
 ]
